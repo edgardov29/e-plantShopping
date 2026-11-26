@@ -160,18 +160,31 @@ body {
     width: 650px;
     font-size: 19px;
 }
-.cart{
-    color: white;
-    display: flex;
+.cart {
+    position: relative;
+    display: inline-block;
 }
-.cart_quantity_count{
-    margin-top: 16px;
-    /* background-color: red; */
-    margin-left: 27px;
-    position: absolute;
-    font-size: 29px;
 
+.cart_quantity_count {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 18px;
+    height: 18px;
+
+    background: red;
+    color: white;
+    border-radius: 50%;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
+
 .plantname_heading{
    display: flex;
    align-items: center;
